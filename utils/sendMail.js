@@ -1,6 +1,4 @@
 const nodemailer = require("nodemailer");
-
-
 // Create a transporter using SMTP
 const transporter = nodemailer.createTransport({
   host: "smtp.gmail.com",
@@ -11,3 +9,4 @@ const transporter = nodemailer.createTransport({
     pass: process.env.SMTP_PASS,
   },
 });
+module.exports=transporter;
